@@ -27,7 +27,6 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 
 <details open markdown="1">
 <summary><b>💻 Technical Tooling Matrix</b></summary>
-<br>
 
 | Category | Tools, Languages & Standards |
 | :--- | :--- |
@@ -38,7 +37,9 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 | **Collaboration & Versioning** | GitHub, Jira, Microsoft Office (Word, PowerPoint, Excel), Google Docs |
 | **Graphics & Video** | Photoshop, Illustrator, InDesign, Visio, Canva, Snagit, Camtasia, Synthesia AI |
 | **Other & Style Guides** | Python Fundamentals, SEO, AI Chatbot Training, AP & MSTP Style Guides |
+
 </details>
+
 
 ---
 
