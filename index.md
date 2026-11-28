@@ -25,18 +25,47 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * **Processes:** Information Architecture, Content Standardisation, Technical Editing, Requirements Gathering, Documentation Lifecycle Management
 </details>
 
-<details open markdown="1">
+<details open>
 <summary><b>💻 Technical Tooling Matrix</b></summary>
 
-| Category | Tools, Languages & Standards |
-| :--- | :--- |
-| **Authoring & CMS** | Confluence, SharePoint, RoboHelp, MadCap Flare, FrameMaker, Oxygen XML, XMetaL, Document360 |
-| **Markup & API** | XML/DITA, Markdown, JSON, Swagger, Postman, HTML, CSS, JavaScript |
-| **Cloud & DevOps** | AWS, Azure, GCP, Linux, AWS/Azure CLI, Terraform, Ansible, Jenkins, Kubernetes, Docker |
-| **Security & Compliance** | DevSecOps, IAM, Networking, NIST, MITRE, GDPR, HIPAA, ISO, COBIT, PCI-DSS |
-| **Collaboration & Versioning** | GitHub, Jira, Microsoft Office (Word, PowerPoint, Excel), Google Docs |
-| **Graphics & Video** | Photoshop, Illustrator, InDesign, Visio, Canva, Snagit, Camtasia, Synthesia AI |
-| **Other & Style Guides** | Python Fundamentals, SEO, AI Chatbot Training, AP & MSTP Style Guides |
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Tools, Languages &amp; Standards</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Authoring &amp; CMS</strong></td>
+      <td>Confluence, SharePoint, RoboHelp, MadCap Flare, FrameMaker, Oxygen XML, XMetaL, Document360</td>
+    </tr>
+    <tr>
+      <td><strong>Markup &amp; API</strong></td>
+      <td>XML/DITA, Markdown, JSON, Swagger, Postman, HTML, CSS, JavaScript</td>
+    </tr>
+    <tr>
+      <td><strong>Cloud &amp; DevOps</strong></td>
+      <td>AWS, Azure, GCP, Linux, AWS/Azure CLI, Terraform, Ansible, Jenkins, Kubernetes, Docker</td>
+    </tr>
+    <tr>
+      <td><strong>Security &amp; Compliance</strong></td>
+      <td>DevSecOps, IAM, Networking, NIST, MITRE, GDPR, HIPAA, ISO, COBIT, PCI-DSS</td>
+    </tr>
+    <tr>
+      <td><strong>Collaboration &amp; Versioning</strong></td>
+      <td>GitHub, Jira, Microsoft Office (Word, PowerPoint, Excel), Google Docs</td>
+    </tr>
+    <tr>
+      <td><strong>Graphics &amp; Video</strong></td>
+      <td>Photoshop, Illustrator, InDesign, Visio, Canva, Snagit, Camtasia, Synthesia AI</td>
+    </tr>
+    <tr>
+      <td><strong>Other &amp; Style Guides</strong></td>
+      <td>Python Fundamentals, SEO, AI Chatbot Training, AP &amp; MSTP Style Guides</td>
+    </tr>
+  </tbody>
+</table>
 
 </details>
 
