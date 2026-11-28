@@ -113,7 +113,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 ---
 
 #### **Technical Documentation Executive** — *Spotcheck Global*
-`September 2022 – June 2023`
+`September 2022 – June 2023` | Client: Saudi Arabia Railways
 * Created user manuals, administrator/customer guides, online help, and presentations for enterprise software applications.
 * Developed knowledge-base articles for AWS-hosted SaaS applications and gathered requirements across BA, development, QA, and marketing teams.
 
@@ -126,8 +126,8 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 
 ---
 
-#### **Senior Consultant, Technical Writer – Contractor** — *VMware (PI Data Centers payroll)*
-`March 2022 – September 2022`
+#### **Senior Consultant, Technical Writer – Contractor** — PI Data Centers*
+`March 2022 – September 2022` | Client: VMware
 * Researched and authored cloud and cybersecurity content, reviewing customer-facing cloud assessment reports for migration.
 * Reviewed technical documentation for VMware products, including **vRA/vRO** and **NSX hosted on AWS**.
 
