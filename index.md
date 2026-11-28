@@ -1,4 +1,4 @@
-# Mustafa Ahmed
+
 **Senior Technical Writer | Software & API Documentation | Cloud | DevOps | Cybersecurity**  
 📍 Hyderabad, India • 📞 +91 8919353170 • 📧 [Mustafa.ahmed079@gmail.com](mailto:Mustafa.ahmed079@gmail.com) • 🔗 [LinkedIn](https://linkedin.com)
 
