@@ -16,7 +16,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 
 ### 🛠️ Core Skills & Tools
 
-<details open>
+<details markdown="1">
 <summary><b>📋 Core Documentation & Domain Competencies</b></summary>
 <br>
 
@@ -25,7 +25,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * **Processes:** Information Architecture, Content Standardisation, Technical Editing, Requirements Gathering, Documentation Lifecycle Management
 </details>
 
-<details open>
+<details markdown="1">
 <summary><b>💻 Technical Tooling Matrix</b></summary>
 <br>
 
@@ -56,7 +56,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * Authored software documentation and release-lifecycle content for GE Vernova power systems products.
 * Produced weekly release newsletters covering bug fixes, new features, and enhancements, while building Confluence documentation explaining feature usage.
 
-<details>
+<details markdown="1">
 <summary><b>🔍 View Additional Highlights & Collaboration</b></summary>
 <br>
 
@@ -71,7 +71,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * Managed end-to-end software documentation and release communications for Nissan products across the release lifecycle.
 * Developed a feature-release webinar framework that streamlined delivery and generated **cost savings of over $100,000**.
 
-<details>
+<details markdown="1">
 <summary><b>🔍 View Additional Highlights & Tooling</b></summary>
 <br>
 
@@ -87,7 +87,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * Created user manuals, administrator/customer guides, online help, and presentations for enterprise software applications.
 * Developed knowledge-base articles for AWS-hosted SaaS applications and gathered requirements across BA, development, QA, and marketing teams.
 
-<details>
+<details markdown="1">
 <summary><b>🔍 View Key Client Work</b></summary>
 <br>
 
@@ -101,7 +101,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * Researched and authored cloud and cybersecurity content, reviewing customer-facing cloud assessment reports for migration.
 * Reviewed technical documentation for VMware products, including **vRA/vRO** and **NSX hosted on AWS**.
 
-<details>
+<details markdown="1">
 <summary><b>🔍 View Additional Highlights</b></summary>
 <br>
 
@@ -113,7 +113,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 
 #### **Earlier Career Roles (2015 – 2022)**
 
-<details>
+<details markdown="1">
 <summary><b>📂 Expand Roles: Infoshare Systems Inc., EC-Council & Digital Nirvana (2015 – 2022)</b></summary>
 <br>
 
@@ -137,7 +137,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 
 ### 📜 Certifications & Training
 
-<details open>
+<details markdown="1">
 <summary><b>🛡️ Cloud, Security & Compliance Certifications</b></summary>
 <br>
 
@@ -148,7 +148,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * **AWS** Security Fundamentals
 </details>
 
-<details>
+<details markdown="1">
 <summary><b>✍️ Technical Writing, API & Agile Training</b></summary>
 <br>
 
