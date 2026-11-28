@@ -25,7 +25,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 * **Processes:** Information Architecture, Content Standardisation, Technical Editing, Requirements Gathering, Documentation Lifecycle Management
 </details>
 
-<details markdown="1">
+<details open markdown="1">
 <summary><b>💻 Technical Tooling Matrix</b></summary>
 <br>
 
