@@ -75,7 +75,7 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 ### 💼 Professional Experience
 
 #### **Developer III, DevOps Engineering – Contractor** — *UST Global*
-`June 2026 – July 2026`
+`June 2026 – July 2026`  | Client: PepsiCo
 * Produced DevSecOps technical documentation for an internal knowledge initiative.
 * Supported the development of an internal LLM-based ChatGPT solution designed to reduce ServiceNow tickets and provide a single source of truth for queries and troubleshooting.
 
