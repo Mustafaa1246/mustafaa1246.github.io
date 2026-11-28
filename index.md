@@ -141,19 +141,19 @@ Technical Writer with **10+ years of experience** in enterprise software, cloud,
 <summary><b>🛡️ Cloud, Security & Compliance Certifications</b></summary>
 <br>
 
-* **ISC2** Certified in Cybersecurity (CC)
-* **Fortinet** NSE 1 Network Security Associate
-* **Microsoft Certified:** Security, Compliance, and Identity Fundamentals
-* **Microsoft Certified:** Azure Fundamentals & Azure Data Fundamentals
-* **AWS** Security Fundamentals
+- **ISC2** Certified in Cybersecurity (CC)
+- **Fortinet** NSE 1 Network Security Associate
+- **Microsoft Certified:** Security, Compliance, and Identity Fundamentals
+- **Microsoft Certified:** Azure Fundamentals & Azure Data Fundamentals
+- **AWS** Security Fundamentals
 </details>
 
 <details markdown="1">
 <summary><b>✍️ Technical Writing, API & Agile Training</b></summary>
 <br>
 
-* **Documentation & APIs:** API Software Documentation • API Technical Writing (JSON/XML & REST) • DITA XML • Technical Writing Essentials • Technical Communication Using AI • Git and GitHub for Writers
-* **Methodologies & Code:** Agile Scrum Fundamentals • Project Management Fundamentals • Business Analysis Fundamentals (IIBA-endorsed) • Python Fundamentals
+- **Documentation & APIs:** API Software Documentation • API Technical Writing (JSON/XML & REST) • DITA XML • Technical Writing Essentials • Technical Communication Using AI • Git and GitHub for Writers
+- **Methodologies & Code:** Agile Scrum Fundamentals • Project Management Fundamentals • Business Analysis Fundamentals (IIBA-endorsed) • Python Fundamentals
 </details>
 
 ---
