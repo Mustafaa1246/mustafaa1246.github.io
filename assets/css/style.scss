@@ -116,4 +116,8 @@ code {
     text-decoration: none;
     color: #000;
   }
- 
+ /* Hide automatic Jekyll theme site title */
+.markdown-body > h1:first-child {
+  display: none;
+}
+
